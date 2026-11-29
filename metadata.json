@@ -1,0 +1,6 @@
+{
+  "name": "دنیای ترشی",
+  "description": "مجموعه‌ای جامع، واقعی و کاملاً آفلاین از دستورهای تهیه ترشی‌های سنتی ایرانی، محلی، سبزیجات، میوه‌ای و بین‌المللی همراه با ماشین حساب مواد اولیه",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
