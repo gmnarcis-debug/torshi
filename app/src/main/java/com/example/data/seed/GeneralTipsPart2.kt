@@ -46,6 +46,7 @@ object GeneralTipsPart2 {
             TipCategories.STORAGE,
             "ظروف را در کابینت تاریک، قفسه دربسته یا جای سایه و خنک بچین.",
             "نور مستقیم خورشید رنگ سبز ترخون، خیار و کلم قرمز را به مرور کدر و قهوه‌ای می‌کند.",
+            imagePath = "asset:images/tips/tip_dark_storage.webp",
             keywords = "نور,نگهداری,سیرترشی,رنگ"
         ),
         tip(
@@ -55,6 +56,7 @@ object GeneralTipsPart2 {
             TipCategories.STORAGE,
             "شیشه‌ها را دور از فر، سماور، رادیاتور و دیوارهای گرم آشپزخانه قرار بده.",
             "نوسان دما باعث از بین رفتن تردی سبزیجات و تسریع فساد می‌شود.",
+            imagePath = "asset:images/tips/tip_away_from_heat.webp",
             keywords = "گرما,دما,نگهداری,کیفیت"
         ),
         tip(
@@ -74,6 +76,7 @@ object GeneralTipsPart2 {
             TipCategories.STORAGE,
             "بلافاصله پس از سرو، لبه شیشه را پاک کن، درب را محکم ببند و شیشه را به یخچال برگردان.",
             "باز ماندن طولانی درب شیشه باعث ورود هاگ‌های قارچ معلق در هوا و تبخیر عطر سرکه می‌شود.",
+            imagePath = "asset:images/tips/tip_reseal_after_use.webp",
             keywords = "درب,مصرف,نگهداری,یخچال"
         ),
         tip(
@@ -83,6 +86,7 @@ object GeneralTipsPart2 {
             TipCategories.PRO_TRICKS,
             "تاریخ شمسی تهیه و نام ترشی (و در صورت نیاز محل نگهداری مانند یخچال) را با ماژیک ضدآب روی برچسب بنویس.",
             "برچسب‌گذاری در ترشی‌های طولانی‌مدت مثل سیرترشی چندساله ضروری است.",
+            imagePath = "asset:images/tips/tip_label_jars.webp",
             keywords = "برچسب,تاریخ,مدیریت,سیرترشی"
         ),
         tip(
@@ -92,6 +96,7 @@ object GeneralTipsPart2 {
             TipCategories.STORAGE,
             "از ریختن باقی‌مانده دو نوع ترشی مختلف در یک شیشه مشترک خودداری کن.",
             "اسیدیته، رطوبت و زمان ماندگاری ترشی‌های مختلف با هم فرق دارد.",
+            imagePath = "asset:images/tips/tip_separate_jars.webp",
             keywords = "ظرف جداگانه,نگهداری,اختلاط"
         ),
         tip(
@@ -102,6 +107,7 @@ object GeneralTipsPart2 {
             "اگر درب فلزی باد کرده یا مایع از کناره‌ها نشت کرده است، بدون باز کردن یا چشیدن، ایمن دور بریز.",
             "برآمدگی غیرعادی درب در کنسرو و ترشی سرکه‌ای می‌تواند نشانه تولید گاز فساد باشد.",
             safetyWarning = "محتویات ظرف دارای نشتی یا درب بادکرده را هرگز نچش.",
+            imagePath = "asset:images/tips/tip_inspect_lid_seal.webp",
             keywords = "درب,بادکردگی,نشتی,فساد,ایمنی"
         ),
         tip(
@@ -112,6 +118,7 @@ object GeneralTipsPart2 {
             "محتویات مشکوک را در کیسه محکم بسته‌بندی کرده و دور بینداز و سطوح تماس‌یافته را کامل بشوی.",
             "تشخیص با چشیدن می‌تواند فرد را در معرض سموم میکروبی قرار دهد.",
             safetyWarning = "هرگز ترشی مشکوک به فساد را برای تست کردن مزه نچش.",
+            imagePath = "asset:images/tips/tip_discard_spoiled.webp",
             keywords = "دورریختن,مشکوک,فساد,ایمنی"
         ),
         tip(
@@ -122,6 +129,7 @@ object GeneralTipsPart2 {
             "در صورت مشاهده هرگونه کپک پشمالو یا رنگی در شیشه، کل شیشه را خالی کن و از بازفرآوری یا جوشاندن آن پرهیز کن.",
             "رشته‌های میکروسکوپی کپک و سموم آن‌ها در عمق مایع ترشی پخش می‌شوند.",
             safetyWarning = "جدا کردن لایه سطحی کپک خطر را از بین نمی‌برد.",
+            imagePath = "asset:images/tips/tip_mold_hazard.webp",
             keywords = "کپک‌زده,ایمنی,فساد,مایکوتوکسین"
         ),
         tip(
@@ -131,6 +139,7 @@ object GeneralTipsPart2 {
             TipCategories.MOLD_PREVENTION,
             "تیرگی غیرطبیعی، لکه‌های سیاه یا تغییر رنگ همراه با بوی نامطبوع و لزج‌شدن را جدی بگیر.",
             "آبی‌شدن ملایم سیر در سرکه واکنش طبیعی گوگرد و اسید است؛ اما اگر همراه کپک یا بوی بد باشد علامت فساد است.",
+            imagePath = "asset:images/tips/tip_color_change_check.webp",
             keywords = "تغییر رنگ,سیر,فساد,ظاهر"
         ),
         tip(
@@ -140,6 +149,7 @@ object GeneralTipsPart2 {
             TipCategories.RATIOS,
             "در دستورهایی که طبق نسخه استاندارد به آب نیاز دارند (مانند خیارشور یا پیکلز)، حتماً از آب آشامیدنی جوشیده و خنک‌شده استفاده کن.",
             "جوشاندن آب پیش از حل کردن نمک بار میکروبی و کلر آزاد را کاهش می‌دهد.",
+            imagePath = "asset:images/tips/tip_boiled_cooled_water.webp",
             keywords = "آب سالم,آب‌نمک,خیارشور,پیکلز"
         ),
         tip(
@@ -149,6 +159,7 @@ object GeneralTipsPart2 {
             TipCategories.RATIOS,
             "برای خیارشور تخمیری اگر آب منطقه بسیار سخت (املاح بالا) است، از آب تصفیه‌شده جوشانده و سردشده استفاده کن.",
             "آب با سختی بسیار بالا می‌تواند باعث کدر شدن یا تیره‌شدن رنگ آب‌نمک شود.",
+            imagePath = "asset:images/tips/tip_filtered_soft_water.webp",
             keywords = "سختی آب,خیارشور,آب‌نمک,تصفیه"
         ),
         tip(
@@ -158,6 +169,7 @@ object GeneralTipsPart2 {
             TipCategories.PRO_TRICKS,
             "هر ترشی را در اوج فصل محصول خودش تهیه کن: گوجه‌سبز و کنگر در بهار، خیار و بادمجان و انبه در تابستان، گل‌کلم و انار در پاییز.",
             "محصولات فصلی قند، عطر و سفتی طبیعی بالاتری دارند.",
+            imagePath = "asset:images/tips/tip_seasonal_harvest.webp",
             keywords = "فصل,خرید,تازگی,مواد اولیه"
         ),
         tip(
@@ -167,6 +179,7 @@ object GeneralTipsPart2 {
             TipCategories.CRISPINESS,
             "هنگام هم‌زدن مواد مخلوط و ریختن در شیشه، از قاشق بزرگ چوبی یا سیلیکونی با حرکات ملایم استفاده کن.",
             "له شدن بافت سبزیجات باعث آزادی شیره داخلی و کدر شدن سرکه می‌شود.",
+            imagePath = "asset:images/tips/tip_gentle_mixing.webp",
             keywords = "له‌شدن,بافت,تردی,مخلوط"
         ),
         tip(
@@ -176,6 +189,7 @@ object GeneralTipsPart2 {
             TipCategories.CRISPINESS,
             "خیارهای ریز و هم‌سایز را در یک شیشه و خیارهای درشت‌تر یا خلالی را در شیشه جداگانه بچین.",
             "یکدستی اندازه باعث می‌شود تمام خیارها هم‌زمان برسند.",
+            imagePath = "asset:images/tips/tip_uniform_cucumbers.webp",
             keywords = "خیار,خیارشور,برش,هم‌اندازه"
         ),
         tip(
@@ -185,6 +199,7 @@ object GeneralTipsPart2 {
             TipCategories.WASHING_PREP,
             "در ترشی مخلوط و هفت‌بیجار، تمام سبزیجات را متناسب با سبک دستور (درشت یا ساطوری ریز) هماهنگ خرد کن.",
             "ناهماهنگی اندازه باعث نرم شدن بیش از حد قطعات کوچک پیش از رسیدن قطعات بزرگ می‌شود.",
+            imagePath = "asset:images/tips/tip_matched_mix_cuts.webp",
             keywords = "هم‌اندازه,مخلوط,هفت‌بیجار"
         ),
         tip(
@@ -194,6 +209,7 @@ object GeneralTipsPart2 {
             TipCategories.WASHING_PREP,
             "بوته‌های سیر سنگین و سفت بدون لکه قهوه‌ای یا پوسیدگی انتخاب کن و پیش از مصرف حبه‌های پوک را جدا ساز.",
             "سیر جوانه‌زده طعم تندتر و گاه تلخی در سرکه ایجاد می‌کند.",
+            imagePath = "asset:images/tips/tip_select_fresh_garlic.webp",
             keywords = "سیر,سیرترشی,انتخاب"
         ),
         tip(
@@ -221,6 +237,7 @@ object GeneralTipsPart2 {
             TipCategories.PRO_TRICKS,
             "میوه‌های سفت یا نیمه‌سفت (مثل سیب، گلابی، به و آلبالوی سفت) را انتخاب کن و در دستورهای دارای پخت کوتاه با نبات یا شکر متعادل بساز.",
             "میوه بیش از حد رسیده در سرکه متلاشی می‌شود.",
+            imagePath = "asset:images/tips/tip_fruit_pickles.webp",
             keywords = "میوه‌ای,سیب,گلابی,به,آلبالو,انبه"
         ),
         tip(
@@ -230,6 +247,7 @@ object GeneralTipsPart2 {
             TipCategories.PRO_TRICKS,
             "میوه‌هایی مانند سیب، گلابی و به را بلافاصله پس از برش وارد مرحله پخت کوتاه در سرکه طبق دستور کن تا اکسید نشوند.",
             "رعایت سرعت در آماده‌سازی میوه‌های حساس رنگ روشن ترشی را حفظ می‌کند.",
+            imagePath = "asset:images/tips/tip_prevent_fruit_browning.webp",
             keywords = "میوه‌ای,سیاه‌شدن,سیب,گلابی,به"
         ),
         tip(

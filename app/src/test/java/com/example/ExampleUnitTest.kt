@@ -110,7 +110,7 @@ class ExampleUnitTest {
         assertEquals("Duplicate tip titles", titles.size, titles.toSet().size)
 
         val dedicatedImages = tips.map { it.imagePath }.filter { it.isNotBlank() }
-        assertEquals("Expected 19 dedicated tip images", 19, dedicatedImages.size)
+        assertEquals("Expected 70 dedicated tip images", 70, dedicatedImages.size)
         assertEquals("Duplicate tip imagePath", dedicatedImages.size, dedicatedImages.toSet().size)
         assertTrue(
             "All dedicated tip images must point to offline WebP assets",

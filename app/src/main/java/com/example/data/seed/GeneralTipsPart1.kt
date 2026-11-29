@@ -98,6 +98,7 @@ object GeneralTipsPart1 {
             "تمام مواد را دانه‌به‌دانه بررسی کن و سبزیجات لک‌دار یا نرم‌شده را کنار بگذار.",
             "یک قطعه آسیب‌دیده می‌تواند کل شیشه را به فساد بکشاند.",
             safetyWarning = "میوه یا سبزی کپک‌زده را به‌طور کامل دور بریز و هرگز با بریدن لکه ظاهری استفاده نکن.",
+            imagePath = "asset:images/tips/tip_remove_damaged.webp",
             keywords = "آسیب‌دیده,پوسیده,کپک,سبزیجات,ایمنی"
         ),
         tip(
@@ -128,6 +129,7 @@ object GeneralTipsPart1 {
             TipCategories.WASHING_PREP,
             "از چاقوی تیز استفاده کن و قطعات گل‌کلم، هویج و کرفس را در ابعاد هم‌تراز برش بزن.",
             "چاقوی تیز بافت سلولی سبزی را کمتر له می‌کند و تردی را بهتر حفظ می‌کند.",
+            imagePath = "asset:images/tips/tip_uniform_cutting.webp",
             keywords = "خردکردن,برش,هم‌اندازه,مخلوط"
         ),
         tip(
@@ -178,6 +180,7 @@ object GeneralTipsPart1 {
             "استاندارد معمول سرکه برای ترشی خانگی اسیدیته ۵ درصد است؛ در صورت تردید درباره اسیدیته، شیشه را در یخچال نگه دار.",
             "اسیدیته کافی مانع رشد باکتری‌های خطرناک می‌شود.",
             safetyWarning = "کاهش اسیدیته به زیر حد ایمن می‌تواند زمینه فساد میکروبی را فراهم کند.",
+            imagePath = "asset:images/tips/tip_vinegar_acidity.webp",
             keywords = "اسیدیته,سرکه,ایمنی,پنج درصد"
         ),
         tip(
@@ -188,6 +191,7 @@ object GeneralTipsPart1 {
             "اگر تیزی طعم سرکه زیاد است، فقط مطابق دستور معتبر از مقدار اندکی نبات یا سرکه ملایم‌تر استفاده کن و آب اضافی نریز.",
             "رقیق کردن خودسرانه سرکه یکی از علل اصلی کپک‌زدن ترشی خانگی است.",
             safetyWarning = "افزودن آب خارج از دستور اسیدیته نگهدارنده ترشی را تضعیف می‌کند.",
+            imagePath = "asset:images/tips/tip_undiluted_vinegar.webp",
             keywords = "رقیق‌کردن,آب,سرکه,کپک,ایمنی"
         ),
         tip(
@@ -197,6 +201,7 @@ object GeneralTipsPart1 {
             TipCategories.VINEGAR_SELECTION,
             "هرگز سرکه یک دستور را خودسرانه با آب‌لیمو تازه جایگزین نکن، مگر اینکه همان دستور دقیقاً چنین جایگزینی را ذکر کرده باشد.",
             "اسید سیتریک آب‌لیمو و اسید استیک سرکه رفتار نگهدارندگی متفاوتی دارند.",
+            imagePath = "asset:images/tips/tip_lemon_vs_vinegar.webp",
             keywords = "آبلیمو,سرکه,اسیدیته,جایگزینی"
         ),
         tip(
@@ -206,6 +211,7 @@ object GeneralTipsPart1 {
             TipCategories.SALT_SPICES,
             "از نمک بدون ید، نمک سنگ تصفیه‌شده یا نمک مخصوص ترشی بدون مواد ضدکلوخه استفاده کن.",
             "نمک یددار و افزودنی‌های ضدکلوخه ممکن است آب‌نمک خیارشور را کدر کنند.",
+            imagePath = "asset:images/tips/tip_pickling_salt.webp",
             keywords = "نمک,بدون ید,خیارشور,کدر,تخمیری"
         ),
         tip(
@@ -226,6 +232,7 @@ object GeneralTipsPart1 {
             "نسبت نمک را دقیقاً مطابق درصد وزن کلم یا آب در دستورهای تخمیری (مثلاً ۲٪ در ساورکرات یا ۵٪ آب‌نمک خیارشور) اجرا کن.",
             "نمک کافی محیط را برای باکتری‌های مفید لاکتیک اسید آماده می‌کند.",
             safetyWarning = "کاهش خودسرانه نمک در تخمیر باعث نرم شدن سبزی و رشد میکروب‌های نامطلوب می‌شود.",
+            imagePath = "asset:images/tips/tip_fermentation_salt.webp",
             keywords = "نمک,تخمیری,کیمچی,ساورکرات,خیارشور"
         ),
         tip(
@@ -245,6 +252,7 @@ object GeneralTipsPart1 {
             TipCategories.SALT_SPICES,
             "ظروف شیشه‌ای درب‌دار و کابینت خشک و خنک بهترین محل برای نگهداری ادویه‌های ترشی است.",
             "رطوبت و بخار اجاق گاز می‌تواند موجب کلوخه شدن و رشد قارچ در ادویه شود.",
+            imagePath = "asset:images/tips/tip_store_spices.webp",
             keywords = "ادویه,نگهداری,رطوبت,نور"
         ),
         tip(
@@ -255,6 +263,7 @@ object GeneralTipsPart1 {
             "سیر تازه را به اندازه دستور خرد یا حبه کن؛ در نگهداری روغنیِ سیر هرگز بدون اسیدیته و یخچال عمل نکن.",
             "برخلاف باور عمومی، افزودن سیر بیشتر مانع کپک نمی‌شود.",
             safetyWarning = "سیر از مواد کم‌اسید است و نگهداری آن در روغن در دمای اتاق خطرناک است.",
+            imagePath = "asset:images/tips/tip_garlic_balance.webp",
             keywords = "سیر,تعادل,ایمنی,سیرترشی"
         ),
         tip(
@@ -264,6 +273,7 @@ object GeneralTipsPart1 {
             TipCategories.SALT_SPICES,
             "برای کار با فلفل‌های تند دستکش بپوش و پس از خرد کردن، تخته کار و دست‌ها را کامل بشوی.",
             "یک سوراخ ریز روی فلفل‌های درسته باعث نفوذ بهتر سرکه به داخل آن می‌شود.",
+            imagePath = "asset:images/tips/tip_select_peppers.webp",
             keywords = "فلفل,تند,هالوپینو,فلفل سبز"
         ),
         tip(
@@ -273,6 +283,7 @@ object GeneralTipsPart1 {
             TipCategories.WASHING_PREP,
             "ترخون، مرزه، نعنا و گشنیز را چند مرحله در کاسه آب سرد تکان بده تا شن و گردوغبار ته‌نشین شود، سپس آبکش و خشک کن.",
             "برگ‌های زرد یا سیاه‌شده پیش از خشک‌کردن باید جدا شوند.",
+            imagePath = "asset:images/tips/tip_wash_herbs.webp",
             keywords = "سبزی معطر,ترخون,شستشو,نعنا,هفت‌بیجار"
         ),
         tip(
@@ -282,6 +293,7 @@ object GeneralTipsPart1 {
             TipCategories.WASHING_PREP,
             "پس از خشک شدن کامل سبزی، با چاقوی تیز برش‌های یکنواخت بزن و از له کردن سبزی روی تخته خودداری کن.",
             "له شدن سبزی معطر باعث تیره شدن آب ترشی می‌شود.",
+            imagePath = "asset:images/tips/tip_chop_herbs.webp",
             keywords = "سبزی معطر,خردکردن,تخته,چاقو"
         ),
         tip(
@@ -291,6 +303,7 @@ object GeneralTipsPart1 {
             TipCategories.WASHING_PREP,
             "بادمجان‌های قلمی، براق، کم‌تخم و سبک نسبت به اندازه را برای شکم‌پر و لیته انتخاب کن.",
             "تخم‌های درشت و زیاد بادمجان‌های پیر باعث تلخی و تغییر بافت ترشی می‌شوند.",
+            imagePath = "asset:images/tips/tip_select_eggplant.webp",
             keywords = "بادمجان,شکم‌پر,لیته,کبابی,حلقه‌ای"
         ),
         tip(
@@ -300,6 +313,7 @@ object GeneralTipsPart1 {
             TipCategories.WASHING_PREP,
             "گل‌کلم سفید و سفت را گلچه‌گلچه کرده، با دقت بشوی و زمان کافی برای خشک شدن لابه‌لای گلچه‌ها اختصاص بده.",
             "رطوبت در شیارهای گل‌کلم دیرتر خشک می‌شود؛ با جریان هوا کاملاً خشکش کن.",
+            imagePath = "asset:images/tips/tip_prep_cauliflower.webp",
             keywords = "گلکلم,مخلوط,خشک‌کردن,آمادهسازی"
         ),
         tip(
@@ -319,6 +333,7 @@ object GeneralTipsPart1 {
             TipCategories.WASHING_PREP,
             "هویج‌ها را با پوست‌کن تمیز کرده و به صورت خلالی، حلقه‌ای یا نگینی یک‌دست برش بده.",
             "برش یکسان هویج در ترشی مخلوط و هویج فوری باعث جا افتادن هم‌زمان می‌شود.",
+            imagePath = "asset:images/tips/tip_prep_carrots.webp",
             keywords = "هویج,مخلوط,فوری,برش"
         ),
         tip(
@@ -339,6 +354,7 @@ object GeneralTipsPart1 {
             "هنگام پختن سرکه، بادمجان یا تمر هندی از قابلمه استیل ضدزنگ، شیشه‌ای یا لعابی سالم استفاده کن.",
             "فلزات واکنش‌پذیر در تماس با اسید سرکه اکسید شده و طعم فلزی و ترکیبات مضر می‌سازند.",
             safetyWarning = "هرگز سرکه یا ترشی را در ظروف آلومینیومی یا مسی بدون پوشش سالم نجوشان و نگهداری نکن.",
+            imagePath = "asset:images/tips/tip_safe_cookware.webp",
             keywords = "ظروف,مس,آلومینیوم,استیل,اشتباهات"
         ),
         tip(
@@ -348,6 +364,7 @@ object GeneralTipsPart1 {
             TipCategories.STERILIZING,
             "پیش از شروع ترشی‌گیری تمام کاردها، ملاقه، قیف و تخته کار را با آب داغ بشوی و خشک کن.",
             "تخته برش سبزیجات باید از تخته گوشت و مرغ خام مجزا باشد.",
+            imagePath = "asset:images/tips/tip_clean_tools.webp",
             keywords = "ابزار,بهداشت,تمیز,تخته,چاقو"
         ),
         tip(
@@ -357,6 +374,7 @@ object GeneralTipsPart1 {
             TipCategories.WASHING_PREP,
             "دست‌ها را دست‌کم ۲۰ ثانیه با آب و صابون بشوی و در صورت نیاز از دستکش تمیز مخصوص غذا استفاده کن.",
             "در ترشی‌های تخمیری مثل کیمچی که مواد با دست ماساژ داده می‌شوند، بهداشت دست حیاتی است.",
+            imagePath = "asset:images/tips/tip_hand_hygiene.webp",
             keywords = "بهداشت,دست,شستشو,کیمچی"
         ),
         tip(
@@ -366,6 +384,7 @@ object GeneralTipsPart1 {
             TipCategories.RATIOS,
             "مواد را به‌آرامی مرتب کن تا فضای پرت زیاد نماند، اما حدود ۱ تا ۲ سانتی‌متر فضای سر شیشه (و ۳ سانتی‌متر در تخمیری) نگه دار.",
             "رعایت فضای سر شیشه مانع تماس مستقیم سرکه با درب فلزی و سرریز شدن مایع می‌شود.",
+            imagePath = "asset:images/tips/tip_jar_headspace.webp",
             keywords = "پرکردن,شیشه,نسبت,فضای خالی"
         ),
         tip(
@@ -375,6 +394,7 @@ object GeneralTipsPart1 {
             TipCategories.FERMENTED,
             "همه تکه‌های کلم یا خیار را زیر سطح آب‌نمک یا سرکه نگه دار و از بالا آمدن قطعات روی سطح جلوگیری کن.",
             "مواد بیرون‌مانده از مایع در معرض اکسیژن به‌سرعت تغییر رنگ داده و کپک می‌زنند.",
+            imagePath = "asset:images/tips/tip_submerged_in_brine.webp",
             keywords = "تخمیری,آب‌نمک,پوشش,وزنه,کپک"
         ),
         tip(
@@ -384,6 +404,7 @@ object GeneralTipsPart1 {
             TipCategories.FERMENTED,
             "وزنه شیشه‌ای یا سرامیکی مخصوص تخمیر (یا یک برگ کلم سالم شسته‌شده زیر شانه شیشه) را روی سبزیجات بگذار.",
             "از سنگ‌های نامطمئن یا اشیای غیرخوراکی که ممکن است با اسید واکنش دهند استفاده نکن.",
+            imagePath = "asset:images/tips/tip_fermentation_weight.webp",
             keywords = "وزنه,تخمیر,ساورکرات,کیمچی,خیارشور"
         ),
         tip(
@@ -393,6 +414,7 @@ object GeneralTipsPart1 {
             TipCategories.STERILIZING,
             "پس از ریختن مواد و سرکه، دور لبه دهانه شیشه را با دستمال کاغذی تمیز پاک کن تا هیچ خرده‌سبزی روی رزوه درب نماند.",
             "باقیمانده مواد روی لبه شیشه مانع بسته شدن کامل درب و باعث نفوذ هوا می‌شود.",
+            imagePath = "asset:images/tips/tip_clean_jar_rim.webp",
             keywords = "قیف,دهانه شیشه,تمیز,بسته‌بندی"
         ),
         tip(
@@ -403,6 +425,7 @@ object GeneralTipsPart1 {
             "در ترشی سرکه‌ای درب را محکم ببند؛ اما در تخمیری از درپوش تخمیر استفاده کن یا روزانه برای خروج گاز درب را کنترل کن.",
             "حبس شدن گاز تخمیر می‌تواند باعث پاشیدن مایع یا شکستن شیشه شود.",
             safetyWarning = "در ظروف تخمیری بدون قفل هوا، بستن سفت درب بدون کنترل روزانه خطرناک است.",
+            imagePath = "asset:images/tips/tip_seal_fermentation_lid.webp",
             keywords = "درب,شیشه,تخمیری,گاز"
         ),
         tip(
@@ -412,6 +435,7 @@ object GeneralTipsPart1 {
             TipCategories.WASHING_PREP,
             "پیشخان آشپزخانه را قبل از چیدن مواد و شیشه‌ها تمیز و خشک کن و مواد خام گوشتی را هم‌زمان روی میز قرار نده.",
             "پیشگیری از آلودگی محیطی اولین گام در سلامت ترشی خانگی است.",
+            imagePath = "asset:images/tips/tip_clean_prep_area.webp",
             keywords = "محل کار,بهداشت,آمادهسازی"
         ),
         tip(
@@ -421,6 +445,7 @@ object GeneralTipsPart1 {
             TipCategories.FERMENTED,
             "دستورهای سرکه‌ای با اسید استیک سرکه اسیدی می‌شوند و دستورهای تخمیری (کیمچی، ساورکرات، خیارشور نمکی) با باکتری‌های لاکتیک.",
             "هرگز مراحل این دو روش را خودسرانه با هم ادغام نکن.",
+            imagePath = "asset:images/tips/tip_vinegar_vs_fermented.webp",
             keywords = "تخمیری,سرکه‌ای,تفاوت,کیمچی,خیارشور"
         ),
         tip(
@@ -430,6 +455,7 @@ object GeneralTipsPart1 {
             TipCategories.FERMENTED,
             "معمولاً دمای ۱۸ تا ۲۲ درجه سانتی‌گراد برای شروع تخمیر لاکتیکی متعادل است؛ ظرف را دور از گرمای شدید و آفتاب بگذار.",
             "گرمای زیاد باعث نرم شدن بافت و رشد مخمرهای نامطلوب می‌شود.",
+            imagePath = "asset:images/tips/tip_fermentation_temp.webp",
             keywords = "دما,تخمیری,کیمچی,ساورکرات,خیارشور"
         ),
         tip(
@@ -439,6 +465,7 @@ object GeneralTipsPart1 {
             TipCategories.FERMENTED,
             "دقیقاً مطابق وزن توصیه‌شده در دستور، نمک بدون ید را محاسبه و به صورت یکنواخت با مواد یا آب ترکیب کن.",
             "نمک بیش از حد تخمیر را کند و طعم را بیش از اندازه شور می‌کند و کمبود آن سبب فساد می‌شود.",
+            imagePath = "asset:images/tips/tip_salt_ratio_ferment.webp",
             keywords = "نمک,تخمیر,ساورکرات,کیمچی,خیارشور"
         ),
         tip(
@@ -448,6 +475,7 @@ object GeneralTipsPart1 {
             TipCategories.FERMENTED,
             "در روزهای اول تخمیر حباب‌های ریز طبیعی هستند، اما باید حتماً بو، ظاهر سطح مایع و نبود کپک را هم بررسی کنی.",
             "در ترشی‌های سرکه‌ایِ پخته‌شده یا سرد، تولید گاز و کف غیرطبیعی می‌تواند نشانه فساد باشد.",
+            imagePath = "asset:images/tips/tip_fermentation_bubbles.webp",
             keywords = "حباب,گاز,تخمیر,فساد"
         ),
         tip(
@@ -458,6 +486,7 @@ object GeneralTipsPart1 {
             "پیش از سرو، ابتدا بوی شیشه را بررسی کن؛ بوی تند و ترش مطبوع طبیعی است اما بوی نامطبوع یا گندیده علامت توقف مصرف است.",
             "حس بویایی یکی از بهترین ابزارها برای تشخیص اولیه فساد است.",
             safetyWarning = "در صورت استشمام بوی تعفن یا غیرعادی، از چشیدن برای اطمینان خودداری کن.",
+            imagePath = "asset:images/tips/tip_ferment_aroma.webp",
             keywords = "بو,تخمیر,فساد,ایمنی"
         ),
         tip(
@@ -478,6 +507,7 @@ object GeneralTipsPart1 {
             TipCategories.FERMENTED,
             "شیشه تخمیر را پشت هم برای چشیدن باز نکن؛ از طریق دیواره شفاف شیشه وضعیت مایع و حباب‌ها را رصد کن.",
             "ورود اکسیژن مکرر شانس رشد مخمر و کپک سطحی را بالا می‌برد.",
+            imagePath = "asset:images/tips/tip_keep_ferment_closed.webp",
             keywords = "تخمیر,شیشه,اکسیژن,کپک"
         ),
         tip(
@@ -487,6 +517,7 @@ object GeneralTipsPart1 {
             TipCategories.PRO_TRICKS,
             "روی یک برچسب کاغذی نام ترشی و تاریخ شمسی روز تهیه را بنویس و روی بدنه شیشه بچسبان.",
             "ثبت تاریخ به‌ویژه برای سیرترشی چندساله و ترشی‌های تخمیری بسیار کاربردی است.",
+            imagePath = "asset:images/tips/tip_date_label_ferment.webp",
             keywords = "تاریخ,برچسب,تخمیر,سیرترشی"
         ),
         tip(
@@ -496,6 +527,7 @@ object GeneralTipsPart1 {
             TipCategories.FERMENTED,
             "اگر به دلیل تخمیر یا تبخیر سطح آب‌نمک پایین رفت، با محلول آب جوشیده سرد و نمک با همان درصد دستور تکمیل کن.",
             "افزودن آب ساده بدون نمک، غلظت محافظ آب‌نمک را کاهش می‌دهد.",
+            imagePath = "asset:images/tips/tip_brine_level_check.webp",
             keywords = "آب‌نمک,تخمیر,کنترل,خیارشور"
         ),
         tip(
@@ -505,6 +537,7 @@ object GeneralTipsPart1 {
             TipCategories.STORAGE,
             "وقتی ترشی به طعم ترش دلخواه رسید، درب شیشه را ببند و به یخچال منتقل کن تا بافت ترد آن باقی بماند.",
             "تخمیر در یخچال متوقف نمی‌شود بلکه بسیار کند و کنترل‌شده ادامه می‌یابد.",
+            imagePath = "asset:images/tips/tip_move_ferment_fridge.webp",
             keywords = "یخچال,تخمیری,نگهداری,کیمچی,ساورکرات,خیارشور"
         )
     )

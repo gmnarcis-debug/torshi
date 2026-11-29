@@ -305,7 +305,7 @@ class ExampleRobolectricTest {
         assertEquals(100, tips.size)
 
         val assignedTips = tips.filter { it.imagePath.isNotBlank() }
-        assertEquals(19, assignedTips.size)
+        assertEquals(70, assignedTips.size)
 
         val shaSet = mutableSetOf<String>()
         val digest = java.security.MessageDigest.getInstance("SHA-256")
